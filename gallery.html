@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D‑галерея проектов | Исматов Дилшод</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html#hero" class="logo">ID<span>.</span></a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Открыть или закрыть навигацию">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html#about">Обо мне</a></li>
+          <li><a href="index.html#portfolio">Проекты</a></li>
+          <li><a href="index.html#blog">Блог</a></li>
+          <li><a href="index.html#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="gallery" class="section">
+      <div class="container section-inner">
+        <div class="section-heading">
+          <h2>3D‑галерея проектов</h2>
+          <p>Коллекция концептов с глубокими тенями, 3D‑поворотами и мягким светом — демонстрация визуального вкуса и работы с фронтендом.</p>
+        </div>
+
+        <div class="gallery-filters">
+          <button class="chip gallery-filter is-active" data-filter="all">Все</button>
+          <button class="chip gallery-filter" data-filter="web">Web‑интерфейсы</button>
+          <button class="chip gallery-filter" data-filter="ui">UI‑концепты</button>
+          <button class="chip gallery-filter" data-filter="exp">Эксперименты</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card" data-category="web">
+            <div class="gallery-card-inner">
+              <div class="gallery-media gradient-1"></div>
+              <div class="gallery-content">
+                <h3>Лэндинг образовательной платформы</h3>
+                <p>3D‑слои, подсветка активных блоков и акцент на читабельной типографике.</p>
+                <span class="gallery-tag">Web‑интерфейсы</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="web">
+            <div class="gallery-card-inner">
+              <div class="gallery-media gradient-2"></div>
+              <div class="gallery-content">
+                <h3>Доска проектов команды</h3>
+                <p>Карточки задач с глубокой перспективой и плавными hover‑состояниями.</p>
+                <span class="gallery-tag">Web‑интерфейсы</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="ui">
+            <div class="gallery-card-inner">
+              <div class="gallery-media gradient-3"></div>
+              <div class="gallery-content">
+                <h3>UI‑кит для тёмных дашбордов</h3>
+                <p>Набор компонентов с единым светом, скруглениями и микровзаимодействиями.</p>
+                <span class="gallery-tag">UI‑концепты</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="ui">
+            <div class="gallery-card-inner">
+              <div class="gallery-media gradient-4"></div>
+              <div class="gallery-content">
+                <h3>Экран авторизации разработчика</h3>
+                <p>Минималистичный вход с подсветкой полей и 3D‑кнопкой действия.</p>
+                <span class="gallery-tag">UI‑концепты</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="exp">
+            <div class="gallery-card-inner">
+              <div class="gallery-media gradient-5"></div>
+              <div class="gallery-content">
+                <h3>Неоновые карточки технологий</h3>
+                <p>Параллакс‑эффекты при движении мыши и мерцание неоновых акцентов.</p>
+                <span class="gallery-tag">Эксперименты</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="exp">
+            <div class="gallery-card-inner">
+              <div class="gallery-media gradient-6"></div>
+              <div class="gallery-content">
+                <h3>3D‑сетап рабочего стола</h3>
+                <p>Сцена с псевдо‑3D картинкой рабочего места и мягкими тенями.</p>
+                <span class="gallery-tag">Эксперименты</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Исматов Дилшод. Все права защищены.</p>
+      <p class="footer-note">3D‑галерея проектов на HTML, CSS и JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>
+

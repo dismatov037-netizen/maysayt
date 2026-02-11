@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Интерактивный dev‑блог | Исматов Дилшод</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html#hero" class="logo">ID<span>.</span></a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Открыть или закрыть навигацию">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html#about">Обо мне</a></li>
+          <li><a href="index.html#portfolio">Проекты</a></li>
+          <li><a href="index.html#blog">Блог</a></li>
+          <li><a href="index.html#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="dev-blog" class="section">
+      <div class="container section-inner">
+        <div class="section-heading">
+          <h2>Интерактивный dev‑блог</h2>
+          <p>Статьи о фронтенде с поиском, фильтрами по темам, избранным и переключением темы оформления.</p>
+        </div>
+
+        <div class="blog-controls">
+          <div class="blog-search">
+            <label for="blog-search-input" class="sr-only">Поиск по статьям</label>
+            <input
+              type="search"
+              id="blog-search-input"
+              placeholder="Искать по заголовку или описанию..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="blog-tags">
+            <button class="chip blog-filter is-active" data-filter="all">Все</button>
+            <button class="chip blog-filter" data-filter="html">HTML</button>
+            <button class="chip blog-filter" data-filter="css">CSS</button>
+            <button class="chip blog-filter" data-filter="js">JavaScript</button>
+            <button class="chip blog-filter" data-filter="career">Карьера</button>
+          </div>
+
+          <button id="blog-theme-toggle" class="btn btn-ghost blog-theme-toggle" type="button">
+            Тёмная тема
+          </button>
+        </div>
+
+        <div id="blog-posts" class="blog-posts-grid">
+          <!-- Посты рендерятся через blog.js -->
+        </div>
+
+        <p id="blog-empty-state" class="blog-empty-state" hidden>
+          Ничего не найдено. Попробуйте изменить запрос или снять фильтры.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Исматов Дилшод. Все права защищены.</p>
+      <p class="footer-note">Dev‑блог на HTML, CSS и JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="blog.js"></script>
+</body>
+</html>
+

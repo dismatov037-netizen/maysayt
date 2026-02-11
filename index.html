@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Исматов Дилшод | Портфолио разработчика</title>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">ID<span>.</span></a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Открыть или закрыть навигацию">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#portfolio">Проекты</a></li>
+          <li><a href="#blog">Блог</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-profile">
+            <div class="hero-avatar">
+              <!-- Фото профиля -->
+              <img src="dilshod-avatar.png" alt="Исматов Дилшод — веб‑разработчик" />
+            </div>
+            <div class="hero-text-block">
+              <p class="hero-kicker">Портфолио · 2026</p>
+              <h1>Исматов Дилшод</h1>
+              <p class="hero-subtitle">Веб‑разработчик · Блогер · Создатель</p>
+            </div>
+          </div>
+          <p class="hero-text">
+            Я создаю современные веб‑интерфейсы с чистым кодом, продуманным UX и акцентом на производительности.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">Смотреть проекты</a>
+            <a href="#contact" class="btn btn-ghost">Связаться со мной</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="hero-card">
+            <p class="hero-card-label">Текущий фокус</p>
+            <p class="hero-card-main">Фронтенд‑разработка и создание контента</p>
+          </div>
+          <div class="hero-meta-grid">
+            <div class="meta-item">
+              <span class="meta-label">Технологии</span>
+              <span class="meta-value">HTML · CSS · JS</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Статус</span>
+              <span class="meta-value online">Открыт к предложениям</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Локация</span>
+              <span class="meta-value">Удалённо · Весь мир</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container section-inner two-column">
+        <div>
+          <h2>Обо мне</h2>
+          <p>
+            Я веб‑разработчик, который любит создавать интерфейсы, ощущающиеся быстрыми, интуитивными и по‑настоящему удобными.
+            Я совмещаю насмотренность в дизайне с сильной технической базой, чтобы запускать продукты, которыми людям приятно пользоваться.
+          </p>
+          <p>
+            Помимо кода, я пишу о веб‑разработке, делюсь экспериментами и документирую свои находки.
+          </p>
+        </div>
+        <div>
+          <h3>Навыки</h3>
+          <ul class="chip-list">
+            <li class="chip">HTML</li>
+            <li class="chip">CSS</li>
+            <li class="chip">JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section">
+      <div class="container section-inner">
+        <div class="section-heading">
+          <h2>Избранные проекты</h2>
+          <p>Несколько недавних работ, которые отражают мой подход к созданию продуктов для веба.</p>
+        </div>
+        <div class="grid cards-grid">
+          <article class="card project-card">
+            <div class="card-body">
+              <h3>Личный дашборд продуктивности</h3>
+              <p>
+                Одностраничный дашборд с задачами, трекером привычек и мини‑аналитикой, данные хранятся прямо в браузере.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="dashboard.html" class="btn btn-outline">Открыть дашборд</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-body">
+              <h3>3D‑галерея проектов</h3>
+              <p>
+                Коллекция работ с 3D‑наведением, параллакс‑эффектами и мягкими подсветками — всё на чистом CSS и JavaScript.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="gallery.html" class="btn btn-outline">Открыть галерею</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-body">
+              <h3>Интерактивный dev‑блог</h3>
+              <p>
+                Блог с фильтрами по темам, поиском по статьям, избранным и тёмной/светлой темой без использования фреймворков.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="blog.html" class="btn btn-outline">Открыть dev‑блог</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="section">
+      <div class="container section-inner">
+        <div class="section-heading">
+          <h2>Свежие статьи</h2>
+          <p>Мысли о современной веб‑разработке и работе в открытом доступе.</p>
+        </div>
+        <div class="grid cards-grid">
+          <article class="card blog-card">
+            <div class="card-body">
+              <h3>Дизайн, который держит фокус</h3>
+              <p>
+                Как использовать композицию, цвет и движение, чтобы направлять внимание и снижать когнитивную нагрузку в интерфейсе.
+              </p>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-outline">Читать дальше</button>
+            </div>
+          </article>
+
+          <article class="card blog-card">
+            <div class="card-body">
+              <h3>CSS в 2026 году</h3>
+              <p>
+                Современные техники вёрстки, fluid‑типографика и почему подход «меньше фреймворков, больше возможностей браузера» выигрывает.
+              </p>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-outline">Читать дальше</button>
+            </div>
+          </article>
+
+          <article class="card blog-card">
+            <div class="card-body">
+              <h3>Чистый JavaScript в продакшене</h3>
+              <p>
+                Как делать интерфейсы живыми и доступными без тяжёлых фронтенд‑фреймворков.
+              </p>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-outline">Читать дальше</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container section-inner two-column">
+        <div>
+          <h2>Контакты</h2>
+          <p>
+            Есть идея проекта, хотите сотрудничать или просто пообщаться? Напишите мне любым удобным способом ниже.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Почта</span>
+              <a href="mailto:dismatov037@gmail.com" class="contact-link">dismatov037@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Телефон</span>
+              <a href="tel:+79531695414" class="contact-link">+7&nbsp;953&nbsp;169‑54‑14</a>
+            </li>
+            <li>
+              <span class="contact-label">Telegram</span>
+              <a href="https://t.me/Ismatov212" target="_blank" rel="noopener" class="contact-link">@Ismatov212</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <form id="contact-form" class="card form-card" novalidate>
+            <div class="card-body">
+              <h3>Написать сообщение</h3>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="name">Имя</label>
+                  <input type="text" id="name" name="name" required placeholder="Ваше имя" />
+                  <p class="field-error" data-for="name"></p>
+                </div>
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required placeholder="name@domain.com" />
+                  <p class="field-error" data-for="email"></p>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="4" required placeholder="Расскажите кратко о задаче или идее"></textarea>
+                <p class="field-error" data-for="message"></p>
+              </div>
+            </div>
+            <div class="card-footer form-footer">
+              <button type="submit" class="btn btn-primary full-width">Отправить сообщение</button>
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Исматов Дилшод. Все права защищены.</p>
+      <p class="footer-note">Сайт на HTML, CSS и чистом JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

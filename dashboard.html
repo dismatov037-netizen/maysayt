@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Личный дашборд продуктивности | Исматов Дилшод</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html#hero" class="logo">ID<span>.</span></a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Открыть или закрыть навигацию">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html#about">Обо мне</a></li>
+          <li><a href="index.html#portfolio">Проекты</a></li>
+          <li><a href="index.html#blog">Блог</a></li>
+          <li><a href="index.html#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="dashboard" class="section">
+      <div class="container section-inner">
+        <div class="section-heading">
+          <h2>Личный дашборд продуктивности</h2>
+          <p>Место, где можно фиксировать задачи, привычки и видеть небольшой прогресс — прямо в браузере.</p>
+        </div>
+
+        <div class="grid cards-grid">
+          <!-- Tasks -->
+          <article class="card" id="tasks-card">
+            <div class="card-body">
+              <h3>Задачи на сегодня</h3>
+              <p>Добавляйте короткие задачи, отмечайте выполненные и возвращайтесь к ним позже — данные сохраняются локально.</p>
+              <form id="task-form" class="form-grid" autocomplete="off">
+                <div class="form-field">
+                  <label for="task-input">Новая задача</label>
+                  <input type="text" id="task-input" placeholder="Например: повторить JavaScript" />
+                </div>
+                <button type="submit" class="btn btn-primary">Добавить</button>
+              </form>
+              <ul id="task-list" class="contact-list"></ul>
+            </div>
+          </article>
+
+          <!-- Habits -->
+          <article class="card" id="habits-card">
+            <div class="card-body">
+              <h3>Привычки</h3>
+              <p>Отмечайте, что уже сделали сегодня. Это простой трекер, который помогает не терять ритм.</p>
+              <ul id="habit-list" class="contact-list"></ul>
+            </div>
+          </article>
+
+          <!-- Summary -->
+          <article class="card" id="summary-card">
+            <div class="card-body">
+              <h3>Итоги дня</h3>
+              <p>Краткая сводка по выполненным задачам и привычкам на основе ваших отмеченных действий.</p>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Задачи</span>
+                  <span class="contact-link" id="summary-tasks">0 выполнено из 0</span>
+                </li>
+                <li>
+                  <span class="contact-label">Привычки</span>
+                  <span class="contact-link" id="summary-habits">0 выполнено из 0</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Исматов Дилшод. Все права защищены.</p>
+      <p class="footer-note">Личный дашборд продуктивности на HTML, CSS и JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
+
